@@ -1,0 +1,216 @@
+(footprint "my_footprints__TO220_horizontal"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (attr through_hole)
+  (fp_text reference "REF**"
+    (at -10.65 -7.99 270)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text value "TO220_horizontal"
+    (at -12.7 -7.62 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -20.32 -5.08)
+    (end -20.32 5.08)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -20.32 5.08)
+    (end -5.08 5.08)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -13.97 -5.08)
+    (end -13.97 5.08)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -5.08 -5.08)
+    (end -20.32 -5.08)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -5.08 -2.159)
+    (end -1.524 -2.159)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -5.08 0.381)
+    (end -1.524 0.381)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -5.08 2.794)
+    (end -1.524 2.794)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -5.08 5.08)
+    (end -5.08 -5.08)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.524 -2.921)
+    (end -5.08 -2.921)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.524 -2.159)
+    (end -1.524 -2.921)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.524 -0.381)
+    (end -5.08 -0.381)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.524 0.381)
+    (end -1.524 -0.381)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.524 2.159)
+    (end -5.08 2.159)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.524 2.794)
+    (end -1.524 2.159)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_circle
+    (center -17.78 0)
+    (end -16.51 0)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill none)
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -20.574 -5.334)
+    (end 1.778 -5.334)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -20.574 5.334)
+    (end -20.574 -5.334)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 1.778 -5.334)
+    (end 1.778 5.334)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 1.778 5.334)
+    (end -20.574 5.334)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (pad "1" thru_hole oval
+    (at 0 2.54 0)
+    (size 3 2)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole oval
+    (at 0 0 0)
+    (size 3 2)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "3" thru_hole oval
+    (at 0 -2.54 0)
+    (size 3 2)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+)

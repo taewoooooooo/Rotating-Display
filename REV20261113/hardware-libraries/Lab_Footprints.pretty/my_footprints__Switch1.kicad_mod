@@ -1,0 +1,118 @@
+(footprint "my_footprints__Switch1"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "print switch")
+  (tags "print switch 1xum")
+  (attr through_hole)
+  (fp_text reference "REF**"
+    (at -0.144346 11.16496 180)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text value "Switch1"
+    (at 0 -0.5 180)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -7.2 1.28)
+    (end -7.2 8.88)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -7.2 1.28)
+    (end 7.2 1.28)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 7.2 1.28)
+    (end 7.2 8.88)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 7.2 8.88)
+    (end -7.2 8.88)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -7.62 1.016)
+    (end -7.62 9.144)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -7.62 9.144)
+    (end 7.62 9.144)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 7.62 1.016)
+    (end -7.62 1.016)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 7.62 9.144)
+    (end 7.62 1.016)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (pad "1" thru_hole circle
+    (at -5.08 5.08 0)
+    (size 2 2)
+    (drill 0.762)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole circle
+    (at 0 5.08 0)
+    (size 2 2)
+    (drill 0.762)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "3" thru_hole circle
+    (at 5.08 5.08 0)
+    (size 2 2)
+    (drill 0.762)
+    (layers "*.Cu" "*.Mask")
+  )
+)

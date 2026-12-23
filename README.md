@@ -1,0 +1,26 @@
+# Rotating LED Display
+
+무선전력전송 기반 잔상 효과(POV) 회전 LED 디스플레이. 고정부의 Royer형 인버터와 PCB 송신 코일이 회전부의 수신 코일에 전력을 전달하고, Arduino Nano와 ESP8266으로 회전 위치에 맞춰 LED 패턴을 출력한다.
+
+![SPECS LAB prototype output](REV20261113/media/SPECS_LAB_frame_01.png)
+
+## Hardware revisions
+
+| Revision | Description | Design files |
+| --- | --- | --- |
+| REV20261113 | 2026-11-13 PCB 제작용 출력 기준, 2026년 종합설계 시제품 | [Revision documentation](REV20261113/README.md) |
+
+이 프로젝트는 RD40 공개 설계를 바탕으로 제작·분석하였다. RD40 원본 자료의 라이선스는 [LICENSE-RD40.txt](LICENSE-RD40.txt)에 보존되어 있다. 연구실 프로젝트의 작업 범위는 부품 선정, PCB 제작 및 조립, 펌웨어 업로드, 구동 확인, 무선전력전송 회로 분석 및 시뮬레이션이다.
+
+## References
+
+- [lhm0/rotating_display (RD40)](https://github.com/lhm0/rotating_display) — Ludwin Monz의 원본 회전 디스플레이 설계 및 펌웨어.
+
+## Repository contents
+
+- [Power supply board](REV20261113/RD40_PS_V1/README.md)
+- [Rotating display board](REV20261113/RD40_display_V1/README.md)
+- [Firmware](REV20261113/firmware/README.md)
+- [Simulation and results](REV20261113/simulation/README.md)
+- [Prototype media](REV20261113/media/README.md)
+- [Verification and provenance](REV20261113/VERIFICATION.md)

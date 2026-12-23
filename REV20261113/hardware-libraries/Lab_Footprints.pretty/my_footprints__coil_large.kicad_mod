@@ -1,0 +1,110 @@
+(footprint "my_footprints__coil_large"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (attr through_hole)
+  (fp_text reference "REF**"
+    (at -42.24 30.07)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text value "coil_large"
+    (at -42.95 31.67)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text user "C2"
+    (at 40.99 28.26)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text user "C1"
+    (at -40.57 28.08)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_circle
+    (center -38 28)
+    (end -36.73 28)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill none)
+    (layer "F.SilkS")
+  )
+  (fp_circle
+    (center 38 28)
+    (end 39.27 28)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill none)
+    (layer "F.SilkS")
+  )
+  (fp_circle
+    (center -38 28)
+    (end -36.73 28)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill none)
+    (layer "F.CrtYd")
+  )
+  (fp_circle
+    (center 38 28)
+    (end 39.27 28)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill none)
+    (layer "F.CrtYd")
+  )
+  (pad "1" thru_hole circle locked
+    (at -38 28)
+    (size 2 2)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole circle locked
+    (at 38 28)
+    (size 2 2)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "3" thru_hole circle locked
+    (at -38 -28)
+    (size 2 2)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "4" thru_hole circle locked
+    (at 38 -28)
+    (size 2 2)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+)

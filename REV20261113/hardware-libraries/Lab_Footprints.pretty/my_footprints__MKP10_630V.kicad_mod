@@ -1,0 +1,110 @@
+(footprint "my_footprints__MKP10_630V"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (attr through_hole)
+  (fp_text reference "REF**"
+    (at -0.682263 4.437991 180)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text value "MKP10_630V"
+    (at -1.8 -3.65 180)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -8.99 -2.5)
+    (end 9 -2.5)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -8.99 2.5)
+    (end -8.98 -2.5)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 8.99 2.5)
+    (end -8.99 2.5)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 9 -2.5)
+    (end 8.99 2.5)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -9.19 -2.7)
+    (end -9.19 2.68)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -9.19 -2.7)
+    (end 9.2 -2.7)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 9.2 -2.7)
+    (end 9.2 2.7)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 9.2 2.7)
+    (end -9.19 2.68)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (pad "1" thru_hole circle
+    (at -7.5 0 0)
+    (size 2.5 2.5)
+    (drill 1.2)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole circle
+    (at 7.5 0 0)
+    (size 2.5 2.5)
+    (drill 1.2)
+    (layers "*.Cu" "*.Mask")
+  )
+)

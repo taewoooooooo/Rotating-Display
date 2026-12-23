@@ -1,0 +1,146 @@
+(footprint "my_footprints__ESP8266_01s"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (attr through_hole)
+  (fp_text reference "REF**"
+    (at 7.747 -9.271 270)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text value "ESP8266_01s"
+    (at 8.88 -10.05 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -2.88 -7.26)
+    (end -2.88 7.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -2.88 7.26)
+    (end 22.11 7.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 22.11 -7.26)
+    (end -2.88 -7.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 22.11 7.26)
+    (end 22.11 -7.26)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -3.175 -7.5565)
+    (end 22.352 -7.5565)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -3.175 7.493)
+    (end -3.175 -7.5565)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 22.352 -7.5565)
+    (end 22.352 7.493)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 22.352 7.493)
+    (end -3.175 7.493)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (pad "1" thru_hole circle locked
+    (at 1.27 3.81 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole circle locked
+    (at 1.27 1.27 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "3" thru_hole circle locked
+    (at 1.27 -1.27 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "4" thru_hole circle locked
+    (at 1.27 -3.81 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "5" thru_hole circle locked
+    (at -1.27 3.81 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "6" thru_hole circle locked
+    (at -1.27 1.27 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "7" thru_hole circle locked
+    (at -1.27 -1.27 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "8" thru_hole circle locked
+    (at -1.27 -3.81 0)
+    (size 1.7 1.7)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+  )
+)

@@ -1,0 +1,114 @@
+(footprint "my_footprints__motor"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (attr through_hole)
+  (fp_text reference "REF**"
+    (at 0.02 -0.634)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text value "motor"
+    (at 7.894 4.954)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text user "+"
+    (at 2.032 3.048)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text user "M"
+    (at 0 5.08)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text user "-"
+    (at 2.032 7.112)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_circle
+    (center 0 5.08)
+    (end 2.54 7.62)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill none)
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.27 1.27)
+    (end 1.27 1.27)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -1.27 8.89)
+    (end -1.27 1.27)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 1.27 1.27)
+    (end 1.27 8.89)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 1.27 8.89)
+    (end -1.27 8.89)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (pad "1" thru_hole circle
+    (at 0 2.54)
+    (size 2 2)
+    (drill 0.762)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole circle
+    (at 0 7.62)
+    (size 2 2)
+    (drill 0.762)
+    (layers "*.Cu" "*.Mask")
+  )
+)

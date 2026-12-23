@@ -1,0 +1,463 @@
+(footprint "my_footprints__Arduino_Nano"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Arduino Nano, http://www.mouser.com/pdfdocs/Gravitech_Arduino_Nano3_0.pdf")
+  (tags "Arduino Nano")
+  (attr through_hole)
+  (fp_text reference "REF**"
+    (at 10.92 11.43)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text value "Arduino_Nano"
+    (at 8.89 19.05 90)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text user "${REFERENCE}"
+    (at 6.35 19.05 90)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -9.02 -3.94)
+    (end -9.02 -1.27)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -9.02 1.27)
+    (end -9.02 39.5)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -9.02 39.5)
+    (end 9.02 39.5)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -6.35 -1.27)
+    (end -9.02 -1.27)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -6.35 1.27)
+    (end -9.02 1.27)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -6.35 1.27)
+    (end -6.35 -1.27)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -6.35 1.27)
+    (end -6.35 36.83)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -6.35 36.83)
+    (end -9.02 36.83)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 6.35 -1.27)
+    (end 6.35 36.83)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 6.35 -1.27)
+    (end 9.02 -1.27)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 6.35 36.83)
+    (end 9.02 36.83)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 9.02 -3.94)
+    (end -9.02 -3.94)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 9.02 39.5)
+    (end 9.02 -3.94)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -9.15 -4.06)
+    (end -9.15 42.16)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -9.15 -4.06)
+    (end 9.13 -4.06)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 9.13 42.16)
+    (end -9.15 42.16)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 9.13 42.16)
+    (end 9.13 -4.06)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -8.89 -2.54)
+    (end -7.62 -3.81)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start -8.89 39.37)
+    (end -8.89 -2.54)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start -7.62 -3.81)
+    (end 8.89 -3.81)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start -3.81 31.75)
+    (end 3.81 31.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start -3.81 41.91)
+    (end -3.81 31.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 3.81 31.75)
+    (end 3.81 41.91)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 3.81 41.91)
+    (end -3.81 41.91)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 8.89 -3.81)
+    (end 8.89 39.37)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 8.89 39.37)
+    (end -8.89 39.37)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (pad "1" thru_hole rect locked
+    (at -7.62 0)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole oval locked
+    (at -7.62 2.54)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "3" thru_hole oval locked
+    (at -7.62 5.08)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "4" thru_hole oval locked
+    (at -7.62 7.62)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "5" thru_hole oval locked
+    (at -7.62 10.16)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "6" thru_hole oval locked
+    (at -7.62 12.7)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "7" thru_hole oval locked
+    (at -7.62 15.24)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "8" thru_hole oval locked
+    (at -7.62 17.78)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "9" thru_hole oval locked
+    (at -7.62 20.32)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "10" thru_hole oval locked
+    (at -7.62 22.86)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "11" thru_hole oval locked
+    (at -7.62 25.4)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "12" thru_hole oval locked
+    (at -7.62 27.94)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "13" thru_hole oval locked
+    (at -7.62 30.48)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "14" thru_hole oval locked
+    (at -7.62 33.02)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "15" thru_hole oval locked
+    (at -7.62 35.56)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "16" thru_hole oval locked
+    (at 7.62 35.56)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "17" thru_hole oval locked
+    (at 7.62 33.02)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "18" thru_hole oval locked
+    (at 7.62 30.48)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "19" thru_hole oval locked
+    (at 7.62 27.94)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "20" thru_hole oval locked
+    (at 7.62 25.4)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "21" thru_hole oval locked
+    (at 7.62 22.86)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "22" thru_hole oval locked
+    (at 7.62 20.32)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "23" thru_hole oval locked
+    (at 7.62 17.78)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "24" thru_hole oval locked
+    (at 7.62 15.24)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "25" thru_hole oval locked
+    (at 7.62 12.7)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "26" thru_hole oval locked
+    (at 7.62 10.16)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "27" thru_hole oval locked
+    (at 7.62 7.62)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "28" thru_hole oval locked
+    (at 7.62 5.08)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "29" thru_hole oval locked
+    (at 7.62 2.54)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "30" thru_hole oval locked
+    (at 7.62 0)
+    (size 1.6 1.6)
+    (drill 1)
+    (layers "*.Cu" "*.Mask")
+  )
+  (model "${KISYS3DMOD}/Module.3dshapes/Arduino_Nano_WithMountingHoles.wrl"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

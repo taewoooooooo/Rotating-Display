@@ -1,0 +1,187 @@
+(footprint "Capacitor_THT__C_Disc_D4.7mm_W2.5mm_P5.00mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.7*2.5mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf")
+  (tags "C Disc series Radial pin pitch 5.00mm  diameter 4.7mm width 2.5mm Capacitor")
+  (attr through_hole)
+  (fp_text reference "REF**"
+    (at 1.84 3.429 90)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text value "C_Disc_D4.7mm_W2.5mm_P5.00mm"
+    (at 3.745 4.191 90)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_text user "${REFERENCE}"
+    (at 2.5 0 180)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 0.94 0.94)
+        (thickness 0.141)
+      )
+    )
+  )
+  (fp_line
+    (start 0.03 -1.37)
+    (end 0.03 -1.055)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 0.03 -1.37)
+    (end 4.97 -1.37)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 0.03 1.055)
+    (end 0.03 1.37)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 0.03 1.37)
+    (end 4.97 1.37)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 4.97 -1.37)
+    (end 4.97 -1.055)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start 4.97 1.055)
+    (end 4.97 1.37)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.05 -1.5)
+    (end -1.05 1.5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -1.05 1.5)
+    (end 6.05 1.5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 6.05 -1.5)
+    (end -1.05 -1.5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 6.05 1.5)
+    (end 6.05 -1.5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 0.15 -1.25)
+    (end 0.15 1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 0.15 1.25)
+    (end 4.85 1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 4.85 -1.25)
+    (end 0.15 -1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 4.85 1.25)
+    (end 4.85 -1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (pad "1" thru_hole circle
+    (at 0 0 0)
+    (size 1.6 1.6)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole circle
+    (at 5 0 0)
+    (size 1.6 1.6)
+    (drill 0.8)
+    (layers "*.Cu" "*.Mask")
+  )
+  (model "${KISYS3DMOD}/Capacitor_THT.3dshapes/C_Disc_D4.7mm_W2.5mm_P5.00mm.wrl"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

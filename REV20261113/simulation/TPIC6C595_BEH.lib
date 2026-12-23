@@ -1,0 +1,50 @@
+* TPIC6C595 behavioral approximation, authored for this project.
+* Source: https://www.ti.com/lit/ds/symlink/tpic6c595.pdf
+* Not a TI model. Shift/latch/active-low OE/CLR and 7-ohm sinks only.
+* Excludes guaranteed timing, current limit, avalanche, thermal effects.
+* Input threshold 0.5*VCC is an idealization, NOT guaranteed VIH/VIL.
+* Power below 4.5V forces reset/off (simplified startup behavior).
+* IQ=1m is a placeholder, NOT a measured device supply current.
+.subckt TPIC6C595_BEH VCC SI D0 D1 D2 D3 CLR_N OE_N SO RCK D4 D5 D6 D7 SRCK GND params: RON=7 IQ=1m
+Bpower pg GND V=if(V(VCC,GND)>4.5,1,0)
+Bsi si_i GND V=if(V(SI,GND)>0.5*V(VCC,GND),1,0)
+Bclk clk_i GND V=if(V(SRCK,GND)>0.5*V(VCC,GND),1,0)
+Blat lat_i GND V=if(V(RCK,GND)>0.5*V(VCC,GND),1,0)
+Bclr clr_i GND V=if(V(pg)<0.5,1,if(V(CLR_N,GND)<0.5*V(VCC,GND),1,0))
+Bpor por_i GND V=1-V(pg,GND)
+Biq VCC GND I={IQ}*limit(V(VCC,GND)/5,0,1)
+As0 si_i GND clk_i GND clr_i GND s0 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Al0 s0 GND lat_i GND por_i GND q0 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Bg0 g0 GND V=if(V(pg,GND)>0.5,if(V(OE_N,GND)<0.5*V(VCC,GND),V(q0,GND),0),0)
+Sd0 D0 GND g0 GND sink
+As1 s0 GND clk_i GND clr_i GND s1 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Al1 s1 GND lat_i GND por_i GND q1 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Bg1 g1 GND V=if(V(pg,GND)>0.5,if(V(OE_N,GND)<0.5*V(VCC,GND),V(q1,GND),0),0)
+Sd1 D1 GND g1 GND sink
+As2 s1 GND clk_i GND clr_i GND s2 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Al2 s2 GND lat_i GND por_i GND q2 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Bg2 g2 GND V=if(V(pg,GND)>0.5,if(V(OE_N,GND)<0.5*V(VCC,GND),V(q2,GND),0),0)
+Sd2 D2 GND g2 GND sink
+As3 s2 GND clk_i GND clr_i GND s3 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Al3 s3 GND lat_i GND por_i GND q3 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Bg3 g3 GND V=if(V(pg,GND)>0.5,if(V(OE_N,GND)<0.5*V(VCC,GND),V(q3,GND),0),0)
+Sd3 D3 GND g3 GND sink
+As4 s3 GND clk_i GND clr_i GND s4 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Al4 s4 GND lat_i GND por_i GND q4 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Bg4 g4 GND V=if(V(pg,GND)>0.5,if(V(OE_N,GND)<0.5*V(VCC,GND),V(q4,GND),0),0)
+Sd4 D4 GND g4 GND sink
+As5 s4 GND clk_i GND clr_i GND s5 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Al5 s5 GND lat_i GND por_i GND q5 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Bg5 g5 GND V=if(V(pg,GND)>0.5,if(V(OE_N,GND)<0.5*V(VCC,GND),V(q5,GND),0),0)
+Sd5 D5 GND g5 GND sink
+As6 s5 GND clk_i GND clr_i GND s6 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Al6 s6 GND lat_i GND por_i GND q6 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Bg6 g6 GND V=if(V(pg,GND)>0.5,if(V(OE_N,GND)<0.5*V(VCC,GND),V(q6,GND),0),0)
+Sd6 D6 GND g6 GND sink
+As7 s6 GND clk_i GND clr_i GND s7 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Al7 s7 GND lat_i GND por_i GND q7 GND DFLOP Vhigh=1 Ref=0.5 Td=10n Trise=2n Tfall=2n
+Bg7 g7 GND V=if(V(pg,GND)>0.5,if(V(OE_N,GND)<0.5*V(VCC,GND),V(q7,GND),0),0)
+Sd7 D7 GND g7 GND sink
+Bso SO GND V=V(s7,GND)*V(VCC,GND)
+.model sink SW(Ron={RON} Roff=1G Vt=0.5 Vh=0)
+.ends TPIC6C595_BEH

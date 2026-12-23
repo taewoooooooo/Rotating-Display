@@ -1,0 +1,9 @@
+.pio/
+.vscode/
+*.kicad_prl
+*.lck
+*-backups/
+__pycache__/
+*.raw
+*.op.raw
+*.tmp
