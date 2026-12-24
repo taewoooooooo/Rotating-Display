@@ -4,6 +4,8 @@
 
 ![SPECS LAB prototype output](REV20261113/media/SPECS_LAB_frame_01.png)
 
+**[사진으로 따라가는 조립 순서](REV20261113/BUILD.md)** · [PCB 주문 파일과 구매표](REV20261113/README.md)
+
 ## Required PCBs
 
 회전 디스플레이 한 대를 제작하려면 다음 **3종의 PCB가 각각 1장씩, 총 3장** 필요하다.
