@@ -2,6 +2,16 @@
 
 2026년 11월 13일 생성한 제작용 파일을 기준으로 정리한 회전 디스플레이 하드웨어 리비전이다. 12월에 진행한 시뮬레이션 및 결과 사진도 함께 보관한다.
 
+## 필수 PCB 3종
+
+한 대에 각 1장씩 필요하다. 부품 구매는 [구매 명세서](BOM_Purchase.xlsx), 보드별 부품 번호와 수량은 각 보드의 BOM을 참고한다.
+
+| 보드 | 부품 목록 | 제작 파일 |
+| --- | --- | --- |
+| [전원 및 송신 코일](RD40_PS_V1/) | [BOM](RD40_PS_V1/BOM.csv) | [Gerber](RD40_PS_V1/gerbers/gerber_PS.zip) |
+| [디스플레이](RD40_display_V1/) | [BOM](RD40_display_V1/BOM.csv) | [Gerber](RD40_display_V1/gerbers/gerber_display.zip) |
+| [수신 코일](Sek_Coil_V2/) | PCB 권선 | [Gerber](Sek_Coil_V2/gerbers/gerber_sek_coil.zip) |
+
 ## Board parameters
 
 | Parameter | Power supply | Display |
@@ -22,11 +32,12 @@
 | --- | --- |
 | [RD40_PS_V1/](RD40_PS_V1/) | 고정측 전원 및 송신 코일 PCB |
 | [RD40_display_V1/](RD40_display_V1/) | 회전측 디스플레이 PCB |
+| [Sek_Coil_V2/](Sek_Coil_V2/) | 회전부 수신 코일 PCB |
 | [BOM_Purchase.xlsx](BOM_Purchase.xlsx) | 2026-11-08 부품 구매 명세서 |
 | [firmware/](firmware/) | 실제 업로드 작업에 사용된 두 PlatformIO 프로젝트 및 저장된 빌드 산출물 |
 | [simulation/](simulation/) | LTspice 모델, 송수신 파형 및 분석 자료 |
 | [media/](media/) | 시제품과 출력 결과 사진 |
-| [additional-hardware/](additional-hardware/) | 별도로 확보한 트레이 및 수신 코일 설계 |
+| [additional-hardware/](additional-hardware/) | 트레이 설계 |
 | [hardware-libraries/](hardware-libraries/) | 기존 PCB에서 추출한 풋프린트와 대응표 |
 
 ## Operating principle

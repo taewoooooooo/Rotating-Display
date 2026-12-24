@@ -4,6 +4,16 @@
 
 ![SPECS LAB prototype output](REV20261113/media/SPECS_LAB_frame_01.png)
 
+## Required PCBs
+
+회전 디스플레이 한 대를 제작하려면 다음 **3종의 PCB가 각각 1장씩, 총 3장** 필요하다.
+
+| PCB | 역할 | 설계 및 제작 자료 |
+| --- | --- | --- |
+| RD40 PS V1 | 고정부 전원 및 송신 코일 | [Power supply board](REV20261113/RD40_PS_V1/README.md) |
+| RD40 Display V1 | 회전부 정류 및 LED 제어 | [Display board](REV20261113/RD40_display_V1/README.md) |
+| Sek Coil V2 | 회전부 무선전력 수신 코일 | [Receiver coil board](REV20261113/Sek_Coil_V2/README.md) |
+
 ## Hardware revisions
 
 | Revision | Description | Design files |
@@ -20,6 +30,7 @@
 
 - [Power supply board](REV20261113/RD40_PS_V1/README.md)
 - [Rotating display board](REV20261113/RD40_display_V1/README.md)
+- [Receiver coil board](REV20261113/Sek_Coil_V2/README.md)
 - [Firmware](REV20261113/firmware/README.md)
 - [Simulation and results](REV20261113/simulation/README.md)
 - [Prototype media](REV20261113/media/README.md)

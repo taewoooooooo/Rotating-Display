@@ -9,7 +9,6 @@
 | --- | --- |
 | [Schematics.pdf](Schematics.pdf) | 원본 회로도 PDF |
 | [BOM.csv](BOM.csv) | KiCad 회로도에서 추출한 BOM |
-| [BOM_PCB.csv](BOM_PCB.csv) | PCB 배치 목록 기준 BOM |
 | [PickPlace.csv](PickPlace.csv) | PCB에서 추출한 좌표, mm 단위 |
 | [PCB_layers.pdf](PCB_layers.pdf) | 동박, 마스크, 실크 레이어 PDF |
 | [gerbers/](gerbers/) | 실제 제작 당시 생성된 Gerber ZIP과 개별 Gerber 및 드릴 파일 |
