@@ -12,11 +12,11 @@
 
 회전 디스플레이 한 대를 제작하려면 다음 **3종의 PCB가 각각 1장씩, 총 3장** 필요하다.
 
-| PCB | 역할 | 설계 및 제작 자료 |
-| --- | --- | --- |
-| RD40 PS V1 | 고정부 전원 및 송신 코일 | [Power supply board](REV20261113/RD40_PS_V1/README.md) |
-| RD40 Display V1 | 회전부 정류 및 LED 제어 | [Display board](REV20261113/RD40_display_V1/README.md) |
-| Sek Coil V2 | 회전부 무선전력 수신 코일 | [Receiver coil board](REV20261113/Sek_Coil_V2/README.md) |
+| PCB | 역할 | KiCad 프로젝트 | PCB 편집 | 제작 안내 |
+| --- | --- | --- | --- | --- |
+| RD40 PS V1 | 고정부 전원 및 송신 코일 | [프로젝트](REV20261113/RD40_PS_V1/hardware/RD40_PS_V1.kicad_pro) | [PCB](REV20261113/RD40_PS_V1/hardware/RD40_PS_V1.kicad_pcb) | [안내](REV20261113/RD40_PS_V1/README.md) |
+| RD40 Display V1 | 회전부 정류 및 LED 제어 | [프로젝트](REV20261113/RD40_display_V1/hardware/RD40_display_V1.kicad_pro) | [PCB](REV20261113/RD40_display_V1/hardware/RD40_display_V1.kicad_pcb) | [안내](REV20261113/RD40_display_V1/README.md) |
+| Sek Coil V2 | 회전부 무선전력 수신 코일 | [프로젝트](REV20261113/Sek_Coil_V2/hardware/Sek_Coil%20V2.kicad_pro) | [PCB](REV20261113/Sek_Coil_V2/hardware/Sek_Coil%20V2.kicad_pcb) | [안내](REV20261113/Sek_Coil_V2/README.md) |GitHub에서 저장소를 클론한 뒤 KiCad에서 해당 보드의 프로젝트 파일을 연다. 배선이나 코일 패턴만 편집하려면 PCB 파일을 직접 열면 된다. 디스플레이와 수신 코일 회로도는 구형 .sch 형식으로 보관했다. KiCad 프로그램은 [공식 다운로드](https://www.kicad.org/download/)에서 설치한다.
 
 ## Hardware revisions
 
